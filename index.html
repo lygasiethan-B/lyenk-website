@@ -18,6 +18,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin />
+    <link rel="preload" as="image" href="assets/review-hero.webp" type="image/webp" fetchpriority="high" />
     <link rel="alternate" type="text/markdown" title="LLMs Plain Text Context" href="https://lyenk.com/llms.txt" />
     <link rel="alternate" type="text/markdown" title="LLMs Full Technical Specification" href="https://lyenk.com/llms-full.txt" />
     
@@ -1502,18 +1503,18 @@
             /* Adaptive background scrims for narrow portrait viewports */
             .hero {
                 padding: 140px 0 80px !important;
-                background: linear-gradient(to bottom, rgba(12, 6, 22, 0.88) 0%, rgba(12, 6, 22, 0.6) 45%, rgba(12, 6, 22, 0.92) 100%), url('assets/review-hero.jpg') center/cover no-repeat !important;
+                background: linear-gradient(to bottom, rgba(12, 6, 22, 0.88) 0%, rgba(12, 6, 22, 0.6) 45%, rgba(12, 6, 22, 0.92) 100%), url('assets/review-hero.webp') center/cover no-repeat !important;
                 min-height: 75vh !important;
             }
 
             .insight-steps {
-                background: linear-gradient(to bottom, rgba(12, 6, 22, 0.9) 0%, rgba(12, 6, 22, 0.6) 45%, rgba(12, 6, 22, 0.92) 100%), url('assets/scan-experience.jpg') center/cover no-repeat !important;
+                background: linear-gradient(to bottom, rgba(12, 6, 22, 0.9) 0%, rgba(12, 6, 22, 0.6) 45%, rgba(12, 6, 22, 0.92) 100%), url('assets/scan-experience.webp') center/cover no-repeat !important;
                 padding: 80px 0 !important;
                 min-height: auto !important;
             }
 
             .cta {
-                background: linear-gradient(to bottom, rgba(12, 6, 22, 0.92) 0%, rgba(12, 6, 22, 0.65) 50%, rgba(12, 6, 22, 0.95) 100%), url('assets/cta-growth.jpg') center/cover no-repeat !important;
+                background: linear-gradient(to bottom, rgba(12, 6, 22, 0.92) 0%, rgba(12, 6, 22, 0.65) 50%, rgba(12, 6, 22, 0.95) 100%), url('assets/cta-growth.webp') center/cover no-repeat !important;
                 padding: 80px 0 !important;
                 min-height: auto !important;
             }
@@ -1874,7 +1875,7 @@
     </aside>
 
     <!-- Hero Section (Section 1: Image BG) -->
-    <section class="hero" id="home" style="padding: 160px 0 100px; background: linear-gradient(to right, rgba(12, 6, 22, 0.8) 0%, rgba(12, 6, 22, 0.45) 45%, rgba(12, 6, 22, 0) 80%), url('assets/review-hero.jpg') center/cover no-repeat; color: #ffffff; position: relative; overflow: hidden; min-height: 85vh; display: flex; align-items: center;">
+    <section class="hero" id="home" style="padding: 160px 0 100px; background: linear-gradient(to right, rgba(12, 6, 22, 0.8) 0%, rgba(12, 6, 22, 0.45) 45%, rgba(12, 6, 22, 0) 80%), url('assets/review-hero.webp') center/cover no-repeat; color: #ffffff; position: relative; overflow: hidden; min-height: 85vh; display: flex; align-items: center;">
         <div class="container" style="width: 100%;">
             <div class="reveal-on-scroll" style="max-width: 580px; text-align: left;">
                 <h1 style="margin-bottom: 18px; font-size: clamp(2.4rem, 4.5vw, 3.8rem); font-weight: 800; line-height: 1.15; letter-spacing: -0.02em; color: #ffffff;">
@@ -1960,7 +1961,7 @@
         </section>
 
         <!-- How It Works / Experience (Section 3: Image BG) -->
-        <section class="insight-steps section-ambient-divider" style="background: linear-gradient(to right, rgba(12, 6, 22, 0.82) 0%, rgba(12, 6, 22, 0.45) 45%, rgba(12, 6, 22, 0) 80%), url('assets/scan-experience.jpg') center/cover no-repeat; color: #ffffff; padding: 120px 0; min-height: 85vh; display: flex; align-items: center;">
+        <section class="insight-steps section-ambient-divider" style="background: linear-gradient(to right, rgba(12, 6, 22, 0.82) 0%, rgba(12, 6, 22, 0.45) 45%, rgba(12, 6, 22, 0) 80%), url('assets/scan-experience.webp') center/cover no-repeat; color: #ffffff; padding: 120px 0; min-height: 85vh; display: flex; align-items: center;">
             <div class="container" style="width: 100%;">
                 <div class="reveal-on-scroll" style="max-width: 560px; text-align: left;">
                     <div style="font-size: 0.8rem; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; color: #b39253; margin-bottom: 14px;">
@@ -2125,7 +2126,7 @@
         </section>
 
         <!-- CTA Section (Section 5: Image BG) -->
-        <section class="cta section-ambient-divider" style="background: linear-gradient(to right, rgba(12, 6, 22, 0.82) 0%, rgba(12, 6, 22, 0.4) 50%, rgba(12, 6, 22, 0) 85%), url('assets/cta-growth.jpg') center/cover no-repeat; color: #ffffff; padding: 120px 0; min-height: 70vh; display: flex; align-items: center;">
+        <section class="cta section-ambient-divider" style="background: linear-gradient(to right, rgba(12, 6, 22, 0.82) 0%, rgba(12, 6, 22, 0.4) 50%, rgba(12, 6, 22, 0) 85%), url('assets/cta-growth.webp') center/cover no-repeat; color: #ffffff; padding: 120px 0; min-height: 70vh; display: flex; align-items: center;">
             <div class="container" style="width: 100%;">
                 <div class="reveal-on-scroll" style="max-width: 580px; text-align: left;">
                     <div style="font-size: 0.8rem; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; color: #b39253; margin-bottom: 14px;">
