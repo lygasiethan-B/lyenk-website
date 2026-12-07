@@ -90,7 +90,7 @@
           "url": "https://lyenk.com/",
           "name": "Lyenk",
           "description": "Customer Reputation Engine, Sovereign Business Email & Cloud Infrastructure Platform",
-          "dateModified": "2026-09-07",
+          "dateModified": "2026-12-07",
           "publisher": {
             "@id": "https://lyenk.com/#organization"
           }
@@ -101,7 +101,7 @@
           "name": "Lyenk",
           "legalName": "Lyenk (Vectra Consults Limited)",
           "url": "https://lyenk.com/",
-          "dateModified": "2026-09-07",
+          "dateModified": "2026-12-07",
           "founder": {
             "@id": "https://lyenk.com/#founder"
           },
@@ -141,6 +141,9 @@
             },
             "url": "https://wa.me/256756180429"
           },
+          "owns": {
+            "@id": "https://lyenk.com/#insight-engine"
+          },
           "sameAs": [
             "https://www.instagram.com/lyenk.comm/",
             "https://medium.com/@lyenk",
@@ -175,7 +178,7 @@
           "email": "info@lyenk.com",
           "url": "https://lyenk.com/",
           "priceRange": "$0 - $49",
-          "dateModified": "2026-09-07",
+          "dateModified": "2026-12-07",
           "founder": {
             "@id": "https://lyenk.com/#founder"
           },
@@ -190,13 +193,6 @@
             "@type": "GeoCoordinates",
             "latitude": "0.3476",
             "longitude": "32.5825"
-          },
-          "aggregateRating": {
-            "@type": "AggregateRating",
-            "ratingValue": "4.9",
-            "reviewCount": "128",
-            "bestRating": "5",
-            "worstRating": "1"
           }
         },
         {
@@ -207,25 +203,28 @@
           "provider": {
             "@id": "https://lyenk.com/#organization"
           },
-          "description": "Automated Google Maps 5-star review acceleration, private customer complaint interception, and instant social proof quote card generation.",
-          "areaServed": {
-            "@type": "Country",
-            "name": "Uganda"
-          },
-          "dateModified": "2026-09-07"
+          "description": "Automated Google Maps 5-star review acceleration, private customer complaint interception, outbound SMS feedback requests, and instant social proof quote card generation.",
+          "areaServed": [
+            { "@type": "Country", "name": "Uganda" },
+            { "@type": "Country", "name": "Kenya" },
+            { "@type": "Country", "name": "Tanzania" },
+            { "@type": "Country", "name": "Rwanda" },
+            { "@type": "Place", "name": "East Africa" }
+          ],
+          "dateModified": "2026-12-07"
         },
         {
           "@type": "HowTo",
           "@id": "https://lyenk.com/#howto-boost-reviews",
           "name": "How to Boost 5-Star Google Reviews and Intercept Complaints in 3 Steps",
           "description": "Step-by-step workflow to route 4-5 star ratings directly to Google Maps and intercept private complaints using Lyenk Insight Engine.",
-          "dateModified": "2026-09-07",
+          "dateModified": "2026-12-07",
           "step": [
             {
               "@type": "HowToStep",
               "position": 1,
               "name": "Deploy Feedback Touchpoint",
-              "text": "Display your branded Lyenk QR stand at counters or tables, or share the direct feedback link via WhatsApp or SMS."
+              "text": "Display your branded Lyenk QR stand at counters or tables, or send outbound SMS feedback request links directly to customers."
             },
             {
               "@type": "HowToStep",
@@ -245,19 +244,13 @@
           "@type": "SoftwareApplication",
           "@id": "https://lyenk.com/#insight-engine",
           "name": "Lyenk Insight Engine 2.0",
+          "url": "https://engine.lyenk.com/",
           "applicationCategory": "BusinessApplication",
           "operatingSystem": "All (Web, iOS, Android, macOS, Windows)",
-          "description": "High-converting customer feedback engine that routes 4–5 star ratings directly to Google Maps, intercepts private complaints before they go public, and generates 1-click social media quote cards.",
-          "dateModified": "2026-09-07",
+          "description": "High-converting customer feedback engine that routes 4-5 star ratings directly to Google Maps, intercepts private complaints before they go public, generates 1-click social media quote cards, and supports 15s voice audio notes and outbound SMS feedback requests.",
+          "dateModified": "2026-12-07",
           "provider": {
             "@id": "https://lyenk.com/#organization"
-          },
-          "aggregateRating": {
-            "@type": "AggregateRating",
-            "ratingValue": "4.9",
-            "reviewCount": "128",
-            "bestRating": "5",
-            "worstRating": "1"
           },
           "offers": [
             {
@@ -273,15 +266,15 @@
               "price": "15.00",
               "priceCurrency": "USD",
               "billingDuration": "P1M",
-              "description": "Up to 500 responses per month, Google Maps booster, 1 location."
+              "description": "Unlimited responses, Google 5-Star booster, private complaint interception, email alerts & PDF export."
             },
             {
               "@type": "Offer",
-              "name": "Growth",
+              "name": "Pro Plan",
               "price": "30.00",
               "priceCurrency": "USD",
               "billingDuration": "P1M",
-              "description": "Up to 2,000 responses per month, WhatsApp & voice note alerts, multi-location."
+              "description": "Social media review cards, live website testimonial carousel, and custom brand colours & themes."
             },
             {
               "@type": "Offer",
@@ -289,14 +282,14 @@
               "price": "49.00",
               "priceCurrency": "USD",
               "billingDuration": "P1M",
-              "description": "Unlimited responses, dedicated account manager, custom domain branding."
+              "description": "15-second voice audio feedback notes and up to 1,000 outbound SMS feedback requests per month (contact info@lyenk.com for higher volume)."
             }
           ]
         },
         {
           "@type": "FAQPage",
           "@id": "https://lyenk.com/#faq",
-          "dateModified": "2026-09-07",
+          "dateModified": "2026-12-07",
           "mainEntity": [
             {
               "@type": "Question",
@@ -319,7 +312,7 @@
               "name": "How does Lyenk intercept private customer complaints?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "When a customer rates 1, 2, or 3 stars, Lyenk intercepts the feedback privately into your confidential business dashboard and sends an instant WhatsApp alert. This prevents public bad reviews while giving management the opportunity to resolve customer issues immediately."
+                "text": "When a customer rates 1, 2, or 3 stars, Lyenk intercepts the feedback privately into your confidential business dashboard and sends an instant email alert. This prevents public bad reviews while giving management the opportunity to resolve customer issues immediately."
               }
             },
             {
@@ -343,7 +336,7 @@
               "name": "How much does Lyenk Insight Engine cost?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "After the 25 free trial responses, pricing starts at $15/month for Starter (500 responses), $30/month for Growth (2,000 responses with WhatsApp and voice alerts), and $49/month for Scale (unlimited responses and custom domain branding)."
+                "text": "After the 25 free trial responses, pricing starts at $15/month for Starter (unlimited responses, Google 5-Star booster, private complaint interception, email alerts & PDF export), $30/month for Pro Plan (social media review cards, live website testimonial carousel, and custom brand colours & themes), and $49/month for Scale (15-second voice audio feedback notes and up to 1,000 outbound SMS feedback requests per month; contact info@lyenk.com for higher volume)."
               }
             },
             {
@@ -1784,7 +1777,7 @@
                     <li><a href="/secure-mail" style="color: #ffffff; font-weight: 700;">Business Email</a></li>
                     <li><a href="#insight-engine">Insights Engine</a></li>
                     <li><a href="#pricing">Pricing</a></li>
-                    <li><a href="https://wa.me/256756180429" class="btn" style="background-color: #ffffff; color: #1C0C2E; font-weight: 800; font-size: 0.8rem; letter-spacing: 0.08em; text-transform: uppercase; padding: 10px 20px; border-radius: 6px; text-decoration: none; transition: all 0.2s;">Get Started</a></li>
+                    <li><a href="https://engine.lyenk.com/#/auth" class="btn" style="background-color: #ffffff; color: #1C0C2E; font-weight: 800; font-size: 0.8rem; letter-spacing: 0.08em; text-transform: uppercase; padding: 10px 20px; border-radius: 6px; text-decoration: none; transition: all 0.2s;">Get Started</a></li>
                 </ul>
             </nav>
         </div>
@@ -1946,9 +1939,9 @@
                         <p style="color: #e9d5ff; font-size: 0.92rem; line-height: 1.6; margin: 0;">Export 5-star reviews to social media cards and embed live website widgets.</p>
                     </div>
                     <div class="hover-elevate" style="background: rgba(255, 255, 255, 0.04); padding: 32px 24px; border-radius: 16px; border: 1px solid rgba(255, 255, 255, 0.08);">
-                        <div style="font-size: 1.5rem; color: #b39253; margin-bottom: 14px;"><i class="fab fa-whatsapp"></i></div>
-                        <h3 style="font-size: 1.2rem; font-weight: 700; color: #ffffff; margin-bottom: 10px;">Audio & WhatsApp Alerts</h3>
-                        <p style="color: #e9d5ff; font-size: 0.92rem; line-height: 1.6; margin: 0;">15s voice notes and instant WhatsApp alerts for urgent customer feedback.</p>
+                        <div style="font-size: 1.5rem; color: #b39253; margin-bottom: 14px;"><i class="fas fa-sms"></i></div>
+                        <h3 style="font-size: 1.2rem; font-weight: 700; color: #ffffff; margin-bottom: 10px;">Voice Notes &amp; Outbound SMS Requests</h3>
+                        <p style="color: #e9d5ff; font-size: 0.92rem; line-height: 1.6; margin: 0;">15s voice audio notes and up to 1,000 outbound SMS feedback requests per month.</p>
                     </div>
                 </div>
 
@@ -1991,7 +1984,7 @@
                     <p style="color: #d8b4fe; font-size: 1.1rem;">All plans include unlimited feedback links. Start with 25 free responses.</p>
                 </div>
                 
-                <div class="pricing-grid stagger-children reveal-on-scroll" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px; margin-top: 40px; align-items: stretch;">
+                <div class="pricing-grid stagger-children reveal-on-scroll" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr)); gap: 30px; margin-top: 40px; align-items: stretch;">
                     <!-- Starter Plan ($15) -->
                     <div class="pricing-card hover-elevate" style="background: rgba(255, 255, 255, 0.04); border: 1px solid rgba(255, 255, 255, 0.08); border-radius: 20px; padding: 40px 30px; text-align: left; display: flex; flex-direction: column; justify-content: space-between;">
                         <div>
@@ -2039,11 +2032,11 @@
                                 <span style="font-size: 2.8rem; font-weight: 800; color: #ffffff;">$49</span>
                                 <span style="color: #e9d5ff; margin-left: 6px; font-weight: 500;">/ mo</span>
                             </div>
-                            <p style="color: #e9d5ff; font-size: 0.9rem; margin-bottom: 25px;">Voice feedback and instant WhatsApp alerts.</p>
+                            <p style="color: #e9d5ff; font-size: 0.9rem; margin-bottom: 25px;">Voice feedback and up to 1,000 outbound SMS feedback requests per month.</p>
                             <ul style="list-style: none; margin-bottom: 30px; padding: 0;">
                                 <li style="margin-bottom: 12px; color: #ffffff; font-size: 0.9rem; display: flex; align-items: center; gap: 10px;"><i class="fas fa-check" style="color: #10b981;"></i> <span><strong>Everything in Pro</strong></span></li>
                                 <li style="margin-bottom: 12px; color: #ffffff; font-size: 0.9rem; display: flex; align-items: center; gap: 10px;"><i class="fas fa-check" style="color: #10b981;"></i> <span>Voice audio feedback (15s notes)</span></li>
-                                <li style="margin-bottom: 12px; color: #ffffff; font-size: 0.9rem; display: flex; align-items: center; gap: 10px;"><i class="fas fa-check" style="color: #10b981;"></i> <span>Instant WhatsApp manager alerts</span></li>
+                                <li style="margin-bottom: 12px; color: #ffffff; font-size: 0.9rem; display: flex; align-items: center; gap: 10px;"><i class="fas fa-check" style="color: #10b981;"></i> <span>Up to 1,000 outbound SMS feedback requests / mo (contact info@lyenk.com for more)</span></li>
                                 <li style="margin-bottom: 12px; color: #ffffff; font-size: 0.9rem; display: flex; align-items: center; gap: 10px;"><i class="fas fa-check" style="color: #10b981;"></i> <span>Priority 24/7 dedicated support</span></li>
                             </ul>
                         </div>
@@ -2064,12 +2057,12 @@
                     <p style="color: #e9d5ff; font-size: 1.05rem; line-height: 1.6;">Lyenk Insight Engine is an automated customer feedback and reputation management software designed for hospitality, healthcare, retail, and service enterprises across East Africa and worldwide. It channels positive reviews to public channels while privately routing customer concerns to operators.</p>
                 </div>
 
-                <div class="stagger-children reveal-on-scroll" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 28px; margin-bottom: 45px;">
+                <div class="stagger-children reveal-on-scroll" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr)); gap: 28px; margin-bottom: 45px;">
                     <!-- Definition Block 1 -->
                     <div class="hover-elevate" style="background: rgba(255, 255, 255, 0.04); padding: 34px 28px; border-radius: 16px; border: 1px solid rgba(255, 255, 255, 0.08);">
                         <h3 style="font-size: 1.25rem; font-weight: 700; color: #ffffff; margin-bottom: 12px;">What is Private Review Interception?</h3>
                         <p style="color: #e9d5ff; font-size: 0.95rem; line-height: 1.6; margin-bottom: 0;">
-                            Private review interception is a proactive reputation protection mechanism where dissatisfied customers submitting 1, 2, or 3-star ratings are routed to a confidential internal feedback channel instead of third-party public platforms. The feedback triggers instant alerts via WhatsApp or email directly to managers, enabling rapid service recovery before grievances turn into public negative reviews.
+                            Private review interception is a proactive reputation protection mechanism where dissatisfied customers submitting 1, 2, or 3-star ratings are routed to a confidential internal feedback channel instead of third-party public platforms. The feedback triggers instant email alerts directly to managers, enabling rapid service recovery before grievances turn into public negative reviews.
                         </p>
                     </div>
 
@@ -2090,10 +2083,10 @@
                     <h3 style="font-size: clamp(1.4rem, 2.5vw, 1.8rem); font-weight: 800; color: #ffffff; margin-bottom: 24px;">How to Boost 5-Star Google Reviews in 3 Steps</h3>
                     <ol style="padding-left: 24px; color: #e9d5ff; font-size: 0.98rem; line-height: 1.8; margin: 0;">
                         <li style="margin-bottom: 16px; padding-left: 8px;">
-                            <strong style="color: #ffffff;">Deploy Touchpoints:</strong> Place branded QR code desk stands, receipt footers, NFC tags, or send automated WhatsApp and SMS survey links directly to guests.
+                            <strong style="color: #ffffff;">Deploy Touchpoints:</strong> Place branded QR code desk stands, receipt footers, NFC tags, or send outbound SMS and email feedback request links directly to guests.
                         </li>
                         <li style="margin-bottom: 16px; padding-left: 8px;">
-                            <strong style="color: #ffffff;">Capture Frictionless Feedback:</strong> Customers rate their experience in under 10 seconds without login barriers, providing star ratings, optional voice notes, and category feedback.
+                            <strong style="color: #ffffff;">Capture Frictionless Feedback:</strong> Customers rate their experience in under 10 seconds without login barriers, providing star ratings, optional 15s voice audio notes, and category feedback.
                         </li>
                         <li style="margin-bottom: 0; padding-left: 8px;">
                             <strong style="color: #ffffff;">Automated Smart Routing:</strong> Promoters giving 4 or 5 stars have their comments copied with 1-click redirection to Google Maps; detractors giving 1 to 3 stars trigger confidential private alerts directly to management.
@@ -2169,7 +2162,7 @@
                         <li><a href="#insight-engine">Insights Engine</a></li>
                         <li><a href="#pricing">Pricing & Plans</a></li>
                         <li><a href="/secure-mail">Business Email</a></li>
-                        <li><a href="https://wa.me/256756180429">Get Started</a></li>
+                        <li><a href="https://wa.me/256756180429">Contact Us</a></li>
                     </ul>
                 </div>
                 <div class="footer-column">
@@ -2194,7 +2187,7 @@
                     <h3>Contact Us</h3>
                     <ul>
                         <li><i class="fas fa-map-marker-alt" aria-hidden="true"></i> Rest of Africa</li>
-                        <li><i class="fas fa-envelope" aria-hidden="true"></i> Email Us: info@lyenk.com</li>
+                        <li><i class="fas fa-envelope" aria-hidden="true"></i> Email Us: <a href="mailto:info@lyenk.com" style="color: #ccc;">info@lyenk.com</a></li>
                         <li><a href="https://wa.me/256756180429" target="_blank" rel="noopener noreferrer" style="color: #25d366; text-decoration: none; display: inline-flex; align-items: center; gap: 8px;"><i class="fab fa-whatsapp" aria-hidden="true" style="font-size: 1.1rem; color: #25d366;"></i> WhatsApp Us</a></li>
                         <li><i class="fas fa-clock" aria-hidden="true"></i> Monday to Friday (09:00 AM to 6:00 PM)</li>
                     </ul>
@@ -2213,19 +2206,6 @@
             </div>
         </div>
     </footer>
-
-    <!-- Google Form Modal -->
-    <div id="google-form-modal" class="modal google-form-modal" role="dialog" aria-labelledby="modal-title" aria-hidden="true">
-        <div class="modal-content">
-            <button class="close-modal" id="close-google-form" aria-label="Close modal">&times;</button>
-            <div class="modal-header">
-                <h2 id="modal-title">Book a Demo</h2>
-            </div>
-            <div class="modal-body">
-                <iframe src="https://docs.google.com/forms/d/e/1FAIpQLSdP8eZg2ZUiksFhR4by6tQlxnLliRMv26YMWS0xUNusAFBHzA/viewform?embedded=true" width="100%" height="1830" frameborder="0" marginheight="0" marginwidth="0" title="Demo booking form">Loading…</iframe>
-            </div>
-        </div>
-    </div>
 
     <!-- FAQs Modal -->
     <div id="faq-modal" class="modal" role="dialog" aria-labelledby="faq-modal-title" aria-hidden="true">
@@ -2288,198 +2268,6 @@
 
                 <div class="highlight-box">
                     <p>Can't find the answer you're looking for? Contact our support team at info@lyenk.com or through our social media channels.</p>
-                </div>
-            </div>
-        </div>
-    </div>
-
-    <!-- Terms & Conditions Modal -->
-    <div id="terms-modal" class="modal" role="dialog" aria-labelledby="terms-modal-title" aria-hidden="true">
-        <div class="modal-content">
-            <button class="close-modal" id="close-terms" aria-label="Close modal">&times;</button>
-            <div class="modal-header">
-                <h2 id="terms-modal-title">Terms and Conditions</h2>
-            </div>
-            <div class="modal-body">
-                <p><strong>Last Updated: January 2025</strong></p>
-                
-                <h3>1. Acceptance of Terms</h3>
-                <p>By accessing and using Lyenk's services, including the Insight Engine and service marketplace, you agree to be bound by these Terms and Conditions.</p>
-                
-                <h3>2. Services Description</h3>
-                <p>Lyenk provides two main services:</p>
-                <ul>
-                    <li><strong>Insight Engine:</strong> A customer feedback collection and analysis platform</li>
-                    <li><strong>Service Marketplace:</strong> A platform connecting businesses with verified service providers</li>
-                </ul>
-                
-                <h3>3. User Accounts</h3>
-                <p>To use our services, you must create an account with accurate and complete information. You are responsible for maintaining the security of your account credentials.</p>
-                
-                <h3>4. Subscription and Payments</h3>
-                <ul>
-                    <li>Subscription fees are billed monthly in advance</li>
-                    <li>All fees are non-refundable except as required by law</li>
-                    <li>We may change subscription fees with 30 days' notice</li>
-                    <li>Free trials are available for first-time users</li>
-                </ul>
-                
-                <h3>5. User Responsibilities</h3>
-                <p>You agree to:</p>
-                <ul>
-                    <li>Use our services only for lawful purposes</li>
-                    <li>Not engage in any fraudulent, misleading, or harmful activities</li>
-                    <li>Respect the intellectual property rights of others</li>
-                    <li>Not attempt to reverse engineer or compromise our platform</li>
-                </ul>
-                
-                <h3>6. Service Providers</h3>
-                <p>For service providers using our marketplace:</p>
-                <ul>
-                    <li>You must provide accurate information about your services and qualifications</li>
-                    <li>You are responsible for the quality and delivery of your services</li>
-                    <li>You must maintain appropriate insurance where required</li>
-                    <li>You agree to resolve disputes professionally</li>
-                </ul>
-                
-                <h3>7. Intellectual Property</h3>
-                <p>All content, features, and functionality of Lyenk's platform are owned by Lyenk and are protected by international copyright, trademark, and other intellectual property laws.</p>
-                
-                <h3>8. Limitation of Liability</h3>
-                <p>Lyenk acts as a platform provider and is not responsible for:</p>
-                <ul>
-                    <li>The quality of services provided by marketplace providers</li>
-                    <li>Disputes between users and service providers</li>
-                    <li>Any indirect, incidental, or consequential damages</li>
-                </ul>
-                
-                <h3>9. Termination</h3>
-                <p>We may suspend or terminate your account if you violate these Terms and Conditions. You may terminate your account at any time.</p>
-                
-                <h3>10. Changes to Terms</h3>
-                <p>We may update these Terms and Conditions from time to time. Continued use of our services after changes constitutes acceptance of the modified terms.</p>
-                
-                <h3>11. Governing Law</h3>
-                <p>These Terms and Conditions are governed by the laws of East Africa. Any disputes shall be resolved through arbitration in accordance with East African arbitration rules.</p>
-                
-                <div class="highlight-box">
-                    <p>If you have any questions about these Terms and Conditions, please contact us at support@lyenk.com.</p>
-                </div>
-            </div>
-        </div>
-    </div>
-
-    <!-- Privacy Policy Modal -->
-    <div id="privacy-modal" class="modal" role="dialog" aria-labelledby="privacy-modal-title" aria-hidden="true">
-        <div class="modal-content">
-            <button class="close-modal" id="close-privacy" aria-label="Close modal">&times;</button>
-            <div class="modal-header">
-                <h2 id="privacy-modal-title">Privacy Policy</h2>
-            </div>
-            <div class="modal-body">
-                <p><strong>Last Updated: January 2025</strong></p>
-                
-                <h3>1. Information We Collect</h3>
-                <p>We collect several types of information to provide and improve our services:</p>
-                
-                <h4>Personal Information</h4>
-                <ul>
-                    <li><strong>Account Information:</strong> Name, email, phone number, business details</li>
-                    <li><strong>Payment Information:</strong> Billing address, payment method details (processed securely by our payment partners)</li>
-                    <li><strong>Communication Data:</strong> Messages, support requests, feedback</li>
-                </ul>
-                
-                <h4>Customer Feedback Data</h4>
-                <ul>
-                    <li>Feedback responses collected through the Insight Engine</li>
-                    <li>Customer ratings and comments</li>
-                    <li>Response metadata (timestamp, device type, etc.)</li>
-                </ul>
-                
-                <h4>Usage Data</h4>
-                <ul>
-                    <li>Platform usage patterns and analytics</li>
-                    <li>IP addresses, browser type, device information</li>
-                    <li>Cookies and similar tracking technologies</li>
-                </ul>
-                
-                <h3>2. How We Use Your Information</h3>
-                <p>We use collected information to:</p>
-                <ul>
-                    <li>Provide and maintain our services</li>
-                    <li>Process payments and manage subscriptions</li>
-                    <li>Send important notifications and updates</li>
-                    <li>Improve and personalize user experience</li>
-                    <li>Analyze platform usage and performance</li>
-                    <li>Prevent fraud and ensure security</li>
-                    <li>Comply with legal obligations</li>
-                </ul>
-                
-                <h3>3. Data Sharing and Disclosure</h3>
-                <p>We may share information with:</p>
-                
-                <h4>Service Providers</h4>
-                <ul>
-                    <li>Payment processors for transaction handling</li>
-                    <li>Cloud hosting providers for data storage</li>
-                    <li>Analytics services for platform improvement</li>
-                    <li>Customer support tools for assistance</li>
-                </ul>
-                
-                <h4>Legal Requirements</h4>
-                <p>We may disclose information when required by law or to:</p>
-                <ul>
-                    <li>Comply with legal obligations</li>
-                    <li>Protect our rights and property</li>
-                    <li>Prevent fraud or security issues</li>
-                    <li>Protect the safety of our users</li>
-                </ul>
-                
-                <h3>4. Data Security</h3>
-                <p>We implement appropriate security measures including:</p>
-                <ul>
-                    <li>Encryption of data in transit and at rest</li>
-                    <li>Regular security assessments and updates</li>
-                    <li>Access controls and authentication</li>
-                    <li>Secure data backup procedures</li>
-                </ul>
-                
-                <h3>5. Your Rights</h3>
-                <p>You have the right to:</p>
-                <ul>
-                    <li>Access your personal information</li>
-                    <li>Correct inaccurate data</li>
-                    <li>Request deletion of your data</li>
-                    <li>Export your data in a portable format</li>
-                    <li>Opt-out of marketing communications</li>
-                    <li>Withdraw consent where applicable</li>
-                </ul>
-                
-                <h3>6. Data Retention</h3>
-                <p>We retain personal information only as long as necessary for:</p>
-                <ul>
-                    <li>Providing our services</li>
-                    <li>Complying with legal obligations</li>
-                    <li>Resolving disputes</li>
-                    <li>Enforcing our agreements</li>
-                </ul>
-                
-                <h3>7. International Data Transfers</h3>
-                <p>As an East Africa-focused platform, we primarily process data within the region. When international transfers occur, we ensure adequate protection through standard contractual clauses or other approved mechanisms.</p>
-                
-                <h3>8. Children's Privacy</h3>
-                <p>Our services are not directed to individuals under 18. We do not knowingly collect personal information from children.</p>
-                
-                <h3>9. Changes to This Policy</h3>
-                <p>We may update this Privacy Policy. We will notify users of significant changes through email or platform notifications.</p>
-                
-                <h3>10. Contact Us</h3>
-                <p>For privacy-related questions or to exercise your rights, contact us at:</p>
-                <p>Email: support@lyenk.com<br>
-                Address: East Africa</p>
-                
-                <div class="highlight-box">
-                    <p>We are committed to protecting your privacy and being transparent about our data practices. If you have any concerns, please don't hesitate to contact us.</p>
                 </div>
             </div>
         </div>
@@ -2551,33 +2339,22 @@
 
         // Modal functionality
         const modals = {
-            googleForm: document.getElementById('google-form-modal'),
-            faq: document.getElementById('faq-modal'),
-            terms: document.getElementById('terms-modal'),
-            privacy: document.getElementById('privacy-modal')
+            faq: document.getElementById('faq-modal')
         };
 
         const openModal = (modal) => {
+            if (!modal) return;
             modal.style.display = 'block';
             modal.setAttribute('aria-hidden', 'false');
             document.body.style.overflow = 'hidden';
         };
 
         const closeModal = (modal) => {
+            if (!modal) return;
             modal.style.display = 'none';
             modal.setAttribute('aria-hidden', 'true');
-            document.body.style.overflow = 'auto';
+            document.body.style.overflow = '';
         };
-
-        // Google Form modal
-        document.getElementById('book-demo-btn')?.addEventListener('click', function(e) {
-            e.preventDefault();
-            openModal(modals.googleForm);
-        });
-
-        document.getElementById('close-google-form')?.addEventListener('click', function() {
-            closeModal(modals.googleForm);
-        });
 
         // FAQs modal
         document.getElementById('faq-link')?.addEventListener('click', function(e) {
@@ -2594,40 +2371,10 @@
             closeModal(modals.faq);
         });
 
-        // Terms & Conditions modal
-        document.getElementById('terms-link')?.addEventListener('click', function(e) {
-            e.preventDefault();
-            openModal(modals.terms);
-        });
-        
-        document.getElementById('terms-link-footer')?.addEventListener('click', function(e) {
-            e.preventDefault();
-            openModal(modals.terms);
-        });
-
-        document.getElementById('close-terms')?.addEventListener('click', function() {
-            closeModal(modals.terms);
-        });
-
-        // Privacy Policy modal
-        document.getElementById('privacy-link')?.addEventListener('click', function(e) {
-            e.preventDefault();
-            openModal(modals.privacy);
-        });
-        
-        document.getElementById('privacy-link-footer')?.addEventListener('click', function(e) {
-            e.preventDefault();
-            openModal(modals.privacy);
-        });
-
-        document.getElementById('close-privacy')?.addEventListener('click', function() {
-            closeModal(modals.privacy);
-        });
-
         // Close modals when clicking outside or pressing Escape
         window.addEventListener('click', function(e) {
             Object.values(modals).forEach(modal => {
-                if (e.target === modal) {
+                if (modal && e.target === modal) {
                     closeModal(modal);
                 }
             });
@@ -2636,7 +2383,7 @@
         document.addEventListener('keydown', function(e) {
             if (e.key === 'Escape') {
                 Object.values(modals).forEach(modal => {
-                    if (modal.style.display === 'block') {
+                    if (modal && modal.style.display === 'block') {
                         closeModal(modal);
                     }
                 });
@@ -2677,17 +2424,6 @@
         document.querySelectorAll('.faq-answer').forEach((answer, index) => {
             answer.id = `faq-answer-${index + 1}`;
         });
-
-        // Form validation example
-        const contactForm = document.querySelector('.contact-form');
-        if (contactForm) {
-            contactForm.addEventListener('submit', function(e) {
-                e.preventDefault();
-                // Add form validation logic here
-                alert('Thank you for your message! We will get back to you soon.');
-                this.reset();
-            });
-        }
 
         // Lazy load images (placeholder for future implementation)
         if ('IntersectionObserver' in window) {

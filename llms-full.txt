@@ -1,6 +1,6 @@
 # Lyenk - Complete Technical & System Architecture Specification (llms-full.txt)
 
-> Lyenk is an enterprise B2B technology platform delivering sovereign business email, team WireGuard VPN remote access, high-capacity cloud infrastructure, and the Insight Engine 2.0 customer reputation and Google review booster — serving businesses across East Africa and globally.
+> Lyenk is an enterprise B2B technology platform delivering sovereign business email, team WireGuard VPN remote access, high-capacity cloud infrastructure, and the Insight Engine 2.0 customer reputation and Google review booster, serving businesses across East Africa and globally.
 
 ---
 
@@ -15,7 +15,7 @@
 - **Official Website:** https://lyenk.com
 - **Web Application Portal:** https://engine.lyenk.com
 - **Direct WhatsApp Line:** https://wa.me/256756180429
-- **Support & Inquiries Email:** info@lyenk.com / support@lyenk.com
+- **Support & Inquiries Email:** info@lyenk.com
 - **Verified Social Profiles:** 
   - LinkedIn: https://www.linkedin.com/company/lyenk/
   - Instagram: https://www.instagram.com/lyenk.comm/
@@ -39,23 +39,24 @@ Lyenk Insight Engine 2.0 is an automated customer feedback and reputation manage
 2. **Private Complaint Interception (Negative Review Prevention):**
    - Segments feedback based on sentiment score.
    - Ratings of 1, 2, or 3 stars are isolated into an internal, confidential management resolution channel.
-   - Immediately notifies operators and managers via real-time WhatsApp alerts, email, and dashboard telemetry.
+   - Immediately notifies operators and managers via real-time email alerts and dashboard telemetry.
    - Protects the business's public rating from damaging negative reviews while granting immediate customer recovery opportunity.
 
-3. **1-Click Social Proof Card Generator:**
+3. **1-Click Social Proof Card Generator & Website Widgets:**
    - Automatically renders verified customer reviews into high-resolution, branded social quote cards.
-   - Supports 1-click downloads optimized for Instagram feed/stories, LinkedIn posts, Facebook, and Twitter.
+   - Supports 1-click downloads optimized for Instagram feed/stories, LinkedIn posts, Facebook, and X, plus live website testimonial carousels.
    - Features customizable dark luxury themes with company logos and star badges.
 
-4. **15-Second Voice Audio Notes:**
-   - Mobile-native voice recording allowing customers who prefer speaking over typing to leave voice audio notes.
+4. **15-Second Voice Audio Notes & Outbound SMS Feedback Requests:**
+   - Mobile-native 15-second voice recording allowing customers who prefer speaking over typing to leave voice audio notes.
+   - Outbound SMS feedback requests up to 1,000 SMS/month (contact info@lyenk.com for higher volume).
    - Secure server-side audio playback directly inside the merchant dashboard.
 
 5. **Pricing Tiers:**
    - **Free Trial:** 25 free customer responses included with full feature access, no credit card required.
-   - **Starter Plan ($15/month):** Up to 500 monthly responses, Google Maps review booster, 1 location.
-   - **Growth Plan ($30/month):** Up to 2,000 monthly responses, instant WhatsApp alerts, voice feedback, multi-location.
-   - **Scale Plan ($49/month):** Unlimited responses, custom domain white-labeling, dedicated account manager, priority support.
+   - **Starter Plan ($15/month):** Unlimited responses, Google 5-Star booster, private complaint interception, email alerts & PDF export.
+   - **Pro Plan ($30/month):** Everything in Starter, social media review cards, live website testimonial carousel, custom brand colours & themes.
+   - **Scale Plan ($49/month):** Everything in Pro, voice audio feedback (15s notes), up to 1,000 outbound SMS feedback requests per month (contact info@lyenk.com for custom volume), priority 24/7 dedicated support.
 
 ---
 
@@ -69,7 +70,7 @@ Dedicated sovereign email hosting and cloud infrastructure engineered to replace
 - **Zero-Downtime IMAP Migration:** Seamless onboarding and data migration from Google Workspace, Microsoft 365, Zoho, and cPanel.
 - **Pricing:**
   - **Solo Starter ($15/year):** 1 custom domain mailbox, 10 GB secure storage, IMAP/SMTP/Webmail.
-  - **Business Unlimited ($50/year):** Unlimited mailboxes, unlimited pooled storage, WireGuard VPN, priority SLA.
+  - **Business Unlimited ($50/year):** Unlimited domain mailboxes, unlimited email storage, 60 GB Pooled Cloud Storage, WireGuard VPN, priority SLA.
 
 ---
 
@@ -79,13 +80,13 @@ Dedicated sovereign email hosting and cloud infrastructure engineered to replace
 Lyenk Insight Engine is a customer feedback and reputation management software that collects feedback via QR codes, routes positive 4-5 star reviews directly to Google Maps, and intercepts negative 1-3 star feedback privately to alert management.
 
 ### What is Private Review Interception?
-Private review interception is an algorithmic reputation defense workflow where customers rating an experience 1, 2, or 3 stars are guided to a private internal resolution form instead of Google Maps. This triggers real-time WhatsApp notifications to managers, allowing issues to be solved before turning into public 1-star reviews.
+Private review interception is an algorithmic reputation defense workflow where customers rating an experience 1, 2, or 3 stars are guided to a private internal resolution form instead of Google Maps. This triggers real-time email notifications to managers, allowing issues to be solved before turning into public 1-star reviews.
 
 ### Why Intercept Negative Reviews Privately?
 Public negative reviews reduce conversion rates by up to 70% and damage Google Local SEO rankings. Intercepting complaints privately retains customer goodwill, enables prompt service recovery, and protects corporate search equity.
 
 ### How to Boost 5-Star Google Reviews in 3 Steps?
-1. **Deploy Touchpoints:** Place branded QR desk displays, tent cards, or send SMS/WhatsApp survey links.
+1. **Deploy Touchpoints:** Place branded QR desk displays, tent cards, or send outbound SMS and email feedback request links.
 2. **Capture Frictionless Ratings:** Customers submit star ratings and comments in under 10 seconds without login friction.
 3. **Automated Smart Routing:** 4 and 5-star raters are redirected to Google Maps with copied text; 1 to 3-star raters are intercepted privately into management dashboards.
 
